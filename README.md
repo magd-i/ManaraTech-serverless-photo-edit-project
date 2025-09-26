@@ -20,11 +20,11 @@ The solution is **scalable, cost-efficient, and serverless**, requiring no manua
 
 
 📌 **Architecture Diagram:**  
-`diagram/solution-architecture.png`
+![Solution Architecture](diagram/solution-architecture.png)
 
 ---
 
-## 🚀 AWS Services Used
+##  AWS Services Used
 - **Amazon S3** – Input & Output buckets for storing images.
 - **AWS Lambda** – Executes image processing logic (resize, watermark).
 - **Amazon API Gateway (Optional)** – Provides REST API endpoint for uploads.
@@ -107,17 +107,3 @@ serverless-image-processing/
 ```
 
 ---
-
-## ✅ Learning Outcomes
-- Built an event-driven **serverless pipeline** using AWS services.
-- Learned how to use **S3 Event Triggers** with Lambda.
-- Processed images at scale without managing servers.
-- Integrated **API Gateway** for user-friendly uploads.
-
----
-
-## 🔮 Future Enhancements
-- Add **authentication/authorization** via Amazon Cognito.
-- Support multiple image formats (PNG, JPG, GIF).
-- Store metadata in **DynamoDB** (upload timestamp, user ID, image size).
-- Build a simple front-end (React/Angular) to interact with API Gateway.
